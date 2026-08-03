@@ -85,6 +85,11 @@ the client (for example `client.session`, `client.file`):
 | `auth` | Set and remove provider credentials (`auth.set`, `auth.remove`) |
 | `sync` | Synchronization operations |
 | `pty` / `tui` | Pseudo-terminal and TUI control |
+| `global_` | Server-wide config get/patch, health, event, dispose, upgrade |
+| `tool` | List provider tools and tool IDs |
+| `worktree` | List, create, remove, and reset git worktrees |
+| `experimental` | Unstable surface: console state and org switching, workspace adapters, capabilities, session and resource listing |
+| `v2` | Next-generation surface with its own sub-namespaces: session, pty, project copy, model, provider, permission, question, agent, command, credential, event, fs, health, integration, location, reference, skill |
 
 The full method list for each namespace is in [api.md](api.md).
 
@@ -125,6 +130,9 @@ client.session.prompt(
     workspace="my-workspace",
 )
 ```
+
+The v2 surface addresses requests by project, subpath, and cursor query parameters instead; the full
+parameter lists are in api.md.
 
 ## Async usage
 
