@@ -1,4 +1,4 @@
-# File generated from our OpenAPI spec by Stainless. See CONTRIBUTING.md for details.
+# Hand-maintained fork of the Stainless-era opencode SDK. Generated code was replaced by manual maintenance; see CONTRIBUTING.md.
 
 from typing import TYPE_CHECKING, Dict, List, Tuple, Union, Optional
 from typing_extensions import Literal, TypeAlias
@@ -490,6 +490,8 @@ class Config(BaseModel):
 
     snapshot: Optional[bool] = None
     """Enable or disable automatic snapshot creation"""
+
+    subagent_depth: Optional[int] = None
 
     tool_output: Optional[ToolOutput] = None
     """Limits applied to tool output before it is truncated"""

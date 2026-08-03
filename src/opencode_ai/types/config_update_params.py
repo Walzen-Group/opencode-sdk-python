@@ -1,4 +1,4 @@
-# File generated from our OpenAPI spec by Stainless. See CONTRIBUTING.md for details.
+# Hand-maintained fork of the Stainless-era opencode SDK. Generated code was replaced by manual maintenance; see CONTRIBUTING.md.
 
 from __future__ import annotations
 
@@ -582,6 +582,8 @@ class ConfigUpdateParams(TypedDict, total=False):
 
     snapshot: bool
     """Enable or disable automatic snapshot creation"""
+
+    subagent_depth: int
 
     tool_output: ToolOutput
     """Limits applied to tool output before it is truncated"""

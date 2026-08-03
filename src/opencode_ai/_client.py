@@ -1,4 +1,4 @@
-# File generated from our OpenAPI spec by Stainless. See CONTRIBUTING.md for details.
+# Hand-maintained fork of the Stainless-era opencode SDK. Generated code was replaced by manual maintenance; see CONTRIBUTING.md.
 
 from __future__ import annotations
 
@@ -22,6 +22,7 @@ from ._types import (
 from ._utils import is_given, get_async_library
 from ._version import __version__
 from .resources import (
+    v2,
     app,
     lsp,
     mcp,
@@ -33,16 +34,20 @@ from .resources import (
     find,
     path,
     sync,
+    tool,
     event,
     config,
     command,
+    global_,
     project,
     session,
     instance,
     provider,
     question,
+    worktree,
     formatter,
     permission,
+    experimental,
 )
 from ._streaming import Stream as Stream, AsyncStream as AsyncStream
 from ._exceptions import APIStatusError
@@ -86,6 +91,11 @@ class Opencode(SyncAPIClient):
     formatter: formatter.FormatterResource
     instance: instance.InstanceResource
     auth: auth.AuthResource
+    global_: global_.GlobalResource
+    tool: tool.ToolResource
+    worktree: worktree.WorktreeResource
+    experimental: experimental.ExperimentalResource
+    v2: v2.V2Resource
     with_raw_response: OpencodeWithRawResponse
     with_streaming_response: OpencodeWithStreamedResponse
 
@@ -153,6 +163,11 @@ class Opencode(SyncAPIClient):
         self.formatter = formatter.FormatterResource(self)
         self.instance = instance.InstanceResource(self)
         self.auth = auth.AuthResource(self)
+        self.global_ = global_.GlobalResource(self)
+        self.tool = tool.ToolResource(self)
+        self.worktree = worktree.WorktreeResource(self)
+        self.experimental = experimental.ExperimentalResource(self)
+        self.v2 = v2.V2Resource(self)
         self.with_raw_response = OpencodeWithRawResponse(self)
         self.with_streaming_response = OpencodeWithStreamedResponse(self)
 
@@ -275,6 +290,11 @@ class AsyncOpencode(AsyncAPIClient):
     formatter: formatter.AsyncFormatterResource
     instance: instance.AsyncInstanceResource
     auth: auth.AsyncAuthResource
+    global_: global_.AsyncGlobalResource
+    tool: tool.AsyncToolResource
+    worktree: worktree.AsyncWorktreeResource
+    experimental: experimental.AsyncExperimentalResource
+    v2: v2.AsyncV2Resource
     with_raw_response: AsyncOpencodeWithRawResponse
     with_streaming_response: AsyncOpencodeWithStreamedResponse
 
@@ -342,6 +362,11 @@ class AsyncOpencode(AsyncAPIClient):
         self.formatter = formatter.AsyncFormatterResource(self)
         self.instance = instance.AsyncInstanceResource(self)
         self.auth = auth.AsyncAuthResource(self)
+        self.global_ = global_.AsyncGlobalResource(self)
+        self.tool = tool.AsyncToolResource(self)
+        self.worktree = worktree.AsyncWorktreeResource(self)
+        self.experimental = experimental.AsyncExperimentalResource(self)
+        self.v2 = v2.AsyncV2Resource(self)
         self.with_raw_response = AsyncOpencodeWithRawResponse(self)
         self.with_streaming_response = AsyncOpencodeWithStreamedResponse(self)
 
@@ -465,6 +490,11 @@ class OpencodeWithRawResponse:
         self.formatter = formatter.FormatterResourceWithRawResponse(client.formatter)
         self.instance = instance.InstanceResourceWithRawResponse(client.instance)
         self.auth = auth.AuthResourceWithRawResponse(client.auth)
+        self.global_ = global_.GlobalResourceWithRawResponse(client.global_)
+        self.tool = tool.ToolResourceWithRawResponse(client.tool)
+        self.worktree = worktree.WorktreeResourceWithRawResponse(client.worktree)
+        self.experimental = experimental.ExperimentalResourceWithRawResponse(client.experimental)
+        self.v2 = v2.V2ResourceWithRawResponse(client.v2)
 
 
 class AsyncOpencodeWithRawResponse:
@@ -490,6 +520,11 @@ class AsyncOpencodeWithRawResponse:
         self.formatter = formatter.AsyncFormatterResourceWithRawResponse(client.formatter)
         self.instance = instance.AsyncInstanceResourceWithRawResponse(client.instance)
         self.auth = auth.AsyncAuthResourceWithRawResponse(client.auth)
+        self.global_ = global_.AsyncGlobalResourceWithRawResponse(client.global_)
+        self.tool = tool.AsyncToolResourceWithRawResponse(client.tool)
+        self.worktree = worktree.AsyncWorktreeResourceWithRawResponse(client.worktree)
+        self.experimental = experimental.AsyncExperimentalResourceWithRawResponse(client.experimental)
+        self.v2 = v2.AsyncV2ResourceWithRawResponse(client.v2)
 
 
 class OpencodeWithStreamedResponse:
@@ -515,6 +550,11 @@ class OpencodeWithStreamedResponse:
         self.formatter = formatter.FormatterResourceWithStreamingResponse(client.formatter)
         self.instance = instance.InstanceResourceWithStreamingResponse(client.instance)
         self.auth = auth.AuthResourceWithStreamingResponse(client.auth)
+        self.global_ = global_.GlobalResourceWithStreamingResponse(client.global_)
+        self.tool = tool.ToolResourceWithStreamingResponse(client.tool)
+        self.worktree = worktree.WorktreeResourceWithStreamingResponse(client.worktree)
+        self.experimental = experimental.ExperimentalResourceWithStreamingResponse(client.experimental)
+        self.v2 = v2.V2ResourceWithStreamingResponse(client.v2)
 
 
 class AsyncOpencodeWithStreamedResponse:
@@ -540,6 +580,11 @@ class AsyncOpencodeWithStreamedResponse:
         self.formatter = formatter.AsyncFormatterResourceWithStreamingResponse(client.formatter)
         self.instance = instance.AsyncInstanceResourceWithStreamingResponse(client.instance)
         self.auth = auth.AsyncAuthResourceWithStreamingResponse(client.auth)
+        self.global_ = global_.AsyncGlobalResourceWithStreamingResponse(client.global_)
+        self.tool = tool.AsyncToolResourceWithStreamingResponse(client.tool)
+        self.worktree = worktree.AsyncWorktreeResourceWithStreamingResponse(client.worktree)
+        self.experimental = experimental.AsyncExperimentalResourceWithStreamingResponse(client.experimental)
+        self.v2 = v2.AsyncV2ResourceWithStreamingResponse(client.v2)
 
 
 Client = Opencode

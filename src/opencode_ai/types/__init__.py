@@ -1,4 +1,4 @@
-# File generated from our OpenAPI spec by Stainless. See CONTRIBUTING.md for details.
+# Hand-maintained fork of the Stainless-era opencode SDK. Generated code was replaced by manual maintenance; see CONTRIBUTING.md.
 
 from __future__ import annotations
 
@@ -39,6 +39,7 @@ from .project import Project as Project
 from .session import Session as Session
 from .provider import Provider as Provider
 from .vcs_info import VcsInfo as VcsInfo
+from .worktree import Worktree as Worktree
 from .lsp_status import LSPStatus as LSPStatus
 from .mcp_status import MCPStatus as MCPStatus
 from .file_source import FileSource as FileSource
@@ -62,6 +63,7 @@ from .formatter_status import FormatterStatus as FormatterStatus
 from .mcp_add_response import McpAddResponse as McpAddResponse
 from .mcp_local_config import McpLocalConfig as McpLocalConfig
 from .question_request import QuestionRequest as QuestionRequest
+from .tool_list_params import ToolListParams as ToolListParams
 from .tool_state_error import ToolStateError as ToolStateError
 from .vcs_apply_params import VcsApplyParams as VcsApplyParams
 from .addressing_params import AddressingParams as AddressingParams
@@ -81,6 +83,7 @@ from .pty_create_params import PtyCreateParams as PtyCreateParams
 from .pty_list_response import PtyListResponse as PtyListResponse
 from .pty_update_params import PtyUpdateParams as PtyUpdateParams
 from .sync_steal_params import SyncStealParams as SyncStealParams
+from .tool_ids_response import ToolIDsResponse as ToolIDsResponse
 from .vcs_diff_response import VcsDiffResponse as VcsDiffResponse
 from .file_list_response import FileListResponse as FileListResponse
 from .find_text_response import FindTextResponse as FindTextResponse
@@ -88,6 +91,10 @@ from .permission_request import PermissionRequest as PermissionRequest
 from .pty_connect_params import PtyConnectParams as PtyConnectParams
 from .snapshot_file_diff import SnapshotFileDiff as SnapshotFileDiff
 from .sync_replay_params import SyncReplayParams as SyncReplayParams
+from .tool_list_response import (
+    ToolListResponse as ToolListResponse,
+    ToolListResponseItem as ToolListResponseItem,
+)
 from .tool_state_pending import ToolStatePending as ToolStatePending
 from .tool_state_running import ToolStateRunning as ToolStateRunning
 from .tui_publish_params import TuiPublishParams as TuiPublishParams
@@ -127,6 +134,8 @@ from .file_content_response import FileContentResponse as FileContentResponse
 from .file_part_input_param import FilePartInputParam as FilePartInputParam
 from .file_part_source_text import FilePartSourceText as FilePartSourceText
 from .find_symbols_response import FindSymbolsResponse as FindSymbolsResponse
+from .global_event_response import GlobalEventResponse as GlobalEventResponse
+from .global_upgrade_params import GlobalUpgradeParams as GlobalUpgradeParams
 from .mcp_status_needs_auth import MCPStatusNeedsAuth as MCPStatusNeedsAuth
 from .project_list_response import ProjectListResponse as ProjectListResponse
 from .project_update_params import ProjectUpdateParams as ProjectUpdateParams
@@ -141,9 +150,11 @@ from .session_todo_response import SessionTodoResponse as SessionTodoResponse
 from .session_update_params import SessionUpdateParams as SessionUpdateParams
 from .text_part_input_param import TextPartInputParam as TextPartInputParam
 from .tui_show_toast_params import TuiShowToastParams as TuiShowToastParams
+from .worktree_reset_params import WorktreeResetParams as WorktreeResetParams
 from .agent_part_input_param import AgentPartInputParam as AgentPartInputParam
 from .app_providers_response import AppProvidersResponse as AppProvidersResponse
 from .file_part_source_param import FilePartSourceParam as FilePartSourceParam
+from .global_health_response import GlobalHealthResponse as GlobalHealthResponse
 from .mcp_local_config_param import McpLocalConfigParam as McpLocalConfigParam
 from .provider_auth_response import ProviderAuthResponse as ProviderAuthResponse
 from .provider_list_response import ProviderListResponse as ProviderListResponse
@@ -152,6 +163,15 @@ from .session_abort_response import SessionAbortResponse as SessionAbortResponse
 from .session_command_params import SessionCommandParams as SessionCommandParams
 from .session_shell_response import SessionShellResponse as SessionShellResponse
 from .tui_open_help_response import TuiOpenHelpResponse as TuiOpenHelpResponse
+from .worktree_create_params import WorktreeCreateParams as WorktreeCreateParams
+from .worktree_list_response import WorktreeListResponse as WorktreeListResponse
+from .worktree_remove_params import WorktreeRemoveParams as WorktreeRemoveParams
+from .global_dispose_response import GlobalDisposeResponse as GlobalDisposeResponse
+from .global_upgrade_response import (
+    GlobalUpgradeFailure as GlobalUpgradeFailure,
+    GlobalUpgradeSuccess as GlobalUpgradeSuccess,
+    GlobalUpgradeResponse as GlobalUpgradeResponse,
+)
 from .mcp_auth_start_response import McpAuthStartResponse as McpAuthStartResponse
 from .mcp_disconnect_response import McpDisconnectResponse as McpDisconnectResponse
 from .mcp_remote_config_param import McpRemoteConfigParam as McpRemoteConfigParam
@@ -162,6 +182,7 @@ from .session_messages_params import SessionMessagesParams as SessionMessagesPar
 from .session_prompt_response import SessionPromptResponse as SessionPromptResponse
 from .session_status_response import SessionStatusResponse as SessionStatusResponse
 from .tui_show_toast_response import TuiShowToastResponse as TuiShowToastResponse
+from .worktree_reset_response import WorktreeResetResponse as WorktreeResetResponse
 from .mcp_auth_callback_params import McpAuthCallbackParams as McpAuthCallbackParams
 from .mcp_auth_remove_response import McpAuthRemoveResponse as McpAuthRemoveResponse
 from .permission_list_response import PermissionListResponse as PermissionListResponse
@@ -174,6 +195,7 @@ from .sync_history_list_params import SyncHistoryListParams as SyncHistoryListPa
 from .tui_append_prompt_params import TuiAppendPromptParams as TuiAppendPromptParams
 from .tui_open_models_response import TuiOpenModelsResponse as TuiOpenModelsResponse
 from .tui_open_themes_response import TuiOpenThemesResponse as TuiOpenThemesResponse
+from .worktree_remove_response import WorktreeRemoveResponse as WorktreeRemoveResponse
 from .formatter_status_response import FormatterStatusResponse as FormatterStatusResponse
 from .instance_dispose_response import InstanceDisposeResponse as InstanceDisposeResponse
 from .permission_reply_response import PermissionReplyResponse as PermissionReplyResponse
@@ -185,6 +207,7 @@ from .session_messages_response import (
 from .tui_clear_prompt_response import TuiClearPromptResponse as TuiClearPromptResponse
 from .tui_control_next_response import TuiControlNextResponse as TuiControlNextResponse
 from .tui_select_session_params import TuiSelectSessionParams as TuiSelectSessionParams
+from .global_config_get_response import GlobalConfigGetResponse as GlobalConfigGetResponse
 from .pty_connect_token_response import PtyConnectTokenResponse as PtyConnectTokenResponse
 from .session_summarize_response import SessionSummarizeResponse as SessionSummarizeResponse
 from .session_update_part_params import SessionUpdatePartParams as SessionUpdatePartParams
