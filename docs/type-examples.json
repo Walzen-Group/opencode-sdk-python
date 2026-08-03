@@ -2168,6 +2168,7 @@
     },
     "small_model": "string",
     "snapshot": false,
+    "subagent_depth": 0,
     "tool_output": {
       "max_bytes": 0,
       "max_lines": 0
@@ -2210,7 +2211,7 @@
     "timeout": 0
   },
   "PermissionActionConfig": "ask",
-  "PermissionConfig": "ask",
+  "Literal": "ask",
   "PermissionConfigObject": {
     "bash": "ask",
     "doom_loop": "ask",
@@ -2228,7 +2229,9 @@
     "webfetch": "ask",
     "websearch": "ask"
   },
-  "PermissionRuleConfig": "ask",
+  "Dict": {
+    "<key>": "ask"
+  },
   "AgentPart": {
     "id": "string",
     "messageID": "string",
@@ -3468,5 +3471,1074 @@
   ],
   "InstanceDisposeResponse": false,
   "AuthSetResponse": false,
-  "AuthRemoveResponse": false
+  "AuthRemoveResponse": false,
+  "GlobalConfigGetResponse": {
+    "$schema": "string",
+    "agent": {
+      "build": {
+        "color": "string",
+        "description": "string",
+        "disable": false,
+        "hidden": false,
+        "maxSteps": 0,
+        "mode": "subagent",
+        "model": "string",
+        "options": {},
+        "permission": {
+          "bash": "ask",
+          "doom_loop": "ask",
+          "edit": "ask",
+          "external_directory": "ask",
+          "glob": "ask",
+          "grep": "ask",
+          "list": "ask",
+          "lsp": "ask",
+          "question": "ask",
+          "read": "ask",
+          "skill": "ask",
+          "task": "ask",
+          "todowrite": "ask",
+          "webfetch": "ask",
+          "websearch": "ask"
+        },
+        "prompt": "string",
+        "steps": 0,
+        "temperature": 0.0,
+        "tools": {
+          "<key>": false
+        },
+        "top_p": 0.0,
+        "variant": "string"
+      },
+      "compaction": {
+        "color": "string",
+        "description": "string",
+        "disable": false,
+        "hidden": false,
+        "maxSteps": 0,
+        "mode": "subagent",
+        "model": "string",
+        "options": {},
+        "permission": {
+          "bash": "ask",
+          "doom_loop": "ask",
+          "edit": "ask",
+          "external_directory": "ask",
+          "glob": "ask",
+          "grep": "ask",
+          "list": "ask",
+          "lsp": "ask",
+          "question": "ask",
+          "read": "ask",
+          "skill": "ask",
+          "task": "ask",
+          "todowrite": "ask",
+          "webfetch": "ask",
+          "websearch": "ask"
+        },
+        "prompt": "string",
+        "steps": 0,
+        "temperature": 0.0,
+        "tools": {
+          "<key>": false
+        },
+        "top_p": 0.0,
+        "variant": "string"
+      },
+      "explore": {
+        "color": "string",
+        "description": "string",
+        "disable": false,
+        "hidden": false,
+        "maxSteps": 0,
+        "mode": "subagent",
+        "model": "string",
+        "options": {},
+        "permission": {
+          "bash": "ask",
+          "doom_loop": "ask",
+          "edit": "ask",
+          "external_directory": "ask",
+          "glob": "ask",
+          "grep": "ask",
+          "list": "ask",
+          "lsp": "ask",
+          "question": "ask",
+          "read": "ask",
+          "skill": "ask",
+          "task": "ask",
+          "todowrite": "ask",
+          "webfetch": "ask",
+          "websearch": "ask"
+        },
+        "prompt": "string",
+        "steps": 0,
+        "temperature": 0.0,
+        "tools": {
+          "<key>": false
+        },
+        "top_p": 0.0,
+        "variant": "string"
+      },
+      "general": {
+        "color": "string",
+        "description": "string",
+        "disable": false,
+        "hidden": false,
+        "maxSteps": 0,
+        "mode": "subagent",
+        "model": "string",
+        "options": {},
+        "permission": {
+          "bash": "ask",
+          "doom_loop": "ask",
+          "edit": "ask",
+          "external_directory": "ask",
+          "glob": "ask",
+          "grep": "ask",
+          "list": "ask",
+          "lsp": "ask",
+          "question": "ask",
+          "read": "ask",
+          "skill": "ask",
+          "task": "ask",
+          "todowrite": "ask",
+          "webfetch": "ask",
+          "websearch": "ask"
+        },
+        "prompt": "string",
+        "steps": 0,
+        "temperature": 0.0,
+        "tools": {
+          "<key>": false
+        },
+        "top_p": 0.0,
+        "variant": "string"
+      },
+      "plan": {
+        "color": "string",
+        "description": "string",
+        "disable": false,
+        "hidden": false,
+        "maxSteps": 0,
+        "mode": "subagent",
+        "model": "string",
+        "options": {},
+        "permission": {
+          "bash": "ask",
+          "doom_loop": "ask",
+          "edit": "ask",
+          "external_directory": "ask",
+          "glob": "ask",
+          "grep": "ask",
+          "list": "ask",
+          "lsp": "ask",
+          "question": "ask",
+          "read": "ask",
+          "skill": "ask",
+          "task": "ask",
+          "todowrite": "ask",
+          "webfetch": "ask",
+          "websearch": "ask"
+        },
+        "prompt": "string",
+        "steps": 0,
+        "temperature": 0.0,
+        "tools": {
+          "<key>": false
+        },
+        "top_p": 0.0,
+        "variant": "string"
+      },
+      "summary": {
+        "color": "string",
+        "description": "string",
+        "disable": false,
+        "hidden": false,
+        "maxSteps": 0,
+        "mode": "subagent",
+        "model": "string",
+        "options": {},
+        "permission": {
+          "bash": "ask",
+          "doom_loop": "ask",
+          "edit": "ask",
+          "external_directory": "ask",
+          "glob": "ask",
+          "grep": "ask",
+          "list": "ask",
+          "lsp": "ask",
+          "question": "ask",
+          "read": "ask",
+          "skill": "ask",
+          "task": "ask",
+          "todowrite": "ask",
+          "webfetch": "ask",
+          "websearch": "ask"
+        },
+        "prompt": "string",
+        "steps": 0,
+        "temperature": 0.0,
+        "tools": {
+          "<key>": false
+        },
+        "top_p": 0.0,
+        "variant": "string"
+      },
+      "title": {
+        "color": "string",
+        "description": "string",
+        "disable": false,
+        "hidden": false,
+        "maxSteps": 0,
+        "mode": "subagent",
+        "model": "string",
+        "options": {},
+        "permission": {
+          "bash": "ask",
+          "doom_loop": "ask",
+          "edit": "ask",
+          "external_directory": "ask",
+          "glob": "ask",
+          "grep": "ask",
+          "list": "ask",
+          "lsp": "ask",
+          "question": "ask",
+          "read": "ask",
+          "skill": "ask",
+          "task": "ask",
+          "todowrite": "ask",
+          "webfetch": "ask",
+          "websearch": "ask"
+        },
+        "prompt": "string",
+        "steps": 0,
+        "temperature": 0.0,
+        "tools": {
+          "<key>": false
+        },
+        "top_p": 0.0,
+        "variant": "string"
+      }
+    },
+    "attachment": {
+      "image": {
+        "auto_resize": false,
+        "max_base64_bytes": 0,
+        "max_height": 0,
+        "max_width": 0
+      }
+    },
+    "autoshare": false,
+    "autoupdate": false,
+    "command": {
+      "<key>": {
+        "template": "string",
+        "agent": "string",
+        "description": "string",
+        "model": "string",
+        "subtask": false,
+        "variant": "string"
+      }
+    },
+    "compaction": {
+      "auto": false,
+      "preserve_recent_tokens": 0,
+      "prune": false,
+      "reserved": 0,
+      "tail_turns": 0
+    },
+    "default_agent": "string",
+    "disabled_providers": [
+      "string"
+    ],
+    "enabled_providers": [
+      "string"
+    ],
+    "enterprise": {
+      "url": "string"
+    },
+    "experimental": {
+      "batch_tool": false,
+      "continue_loop_on_deny": false,
+      "disable_paste_summary": false,
+      "mcp_timeout": 0,
+      "openTelemetry": false,
+      "policies": [
+        {
+          "action": "provider.use",
+          "effect": "allow",
+          "resource": "string"
+        }
+      ],
+      "primary_tools": [
+        "string"
+      ]
+    },
+    "formatter": false,
+    "instructions": [
+      "string"
+    ],
+    "layout": "auto",
+    "logLevel": "DEBUG",
+    "lsp": false,
+    "mcp": {
+      "<key>": {
+        "command": [
+          "string"
+        ],
+        "type": "local",
+        "enabled": false,
+        "environment": {
+          "<key>": "string"
+        },
+        "timeout": 0
+      }
+    },
+    "mode": {
+      "build": {
+        "color": "string",
+        "description": "string",
+        "disable": false,
+        "hidden": false,
+        "maxSteps": 0,
+        "mode": "subagent",
+        "model": "string",
+        "options": {},
+        "permission": {
+          "bash": "ask",
+          "doom_loop": "ask",
+          "edit": "ask",
+          "external_directory": "ask",
+          "glob": "ask",
+          "grep": "ask",
+          "list": "ask",
+          "lsp": "ask",
+          "question": "ask",
+          "read": "ask",
+          "skill": "ask",
+          "task": "ask",
+          "todowrite": "ask",
+          "webfetch": "ask",
+          "websearch": "ask"
+        },
+        "prompt": "string",
+        "steps": 0,
+        "temperature": 0.0,
+        "tools": {
+          "<key>": false
+        },
+        "top_p": 0.0,
+        "variant": "string"
+      },
+      "plan": {
+        "color": "string",
+        "description": "string",
+        "disable": false,
+        "hidden": false,
+        "maxSteps": 0,
+        "mode": "subagent",
+        "model": "string",
+        "options": {},
+        "permission": {
+          "bash": "ask",
+          "doom_loop": "ask",
+          "edit": "ask",
+          "external_directory": "ask",
+          "glob": "ask",
+          "grep": "ask",
+          "list": "ask",
+          "lsp": "ask",
+          "question": "ask",
+          "read": "ask",
+          "skill": "ask",
+          "task": "ask",
+          "todowrite": "ask",
+          "webfetch": "ask",
+          "websearch": "ask"
+        },
+        "prompt": "string",
+        "steps": 0,
+        "temperature": 0.0,
+        "tools": {
+          "<key>": false
+        },
+        "top_p": 0.0,
+        "variant": "string"
+      }
+    },
+    "model": "string",
+    "permission": {
+      "bash": "ask",
+      "doom_loop": "ask",
+      "edit": "ask",
+      "external_directory": "ask",
+      "glob": "ask",
+      "grep": "ask",
+      "list": "ask",
+      "lsp": "ask",
+      "question": "ask",
+      "read": "ask",
+      "skill": "ask",
+      "task": "ask",
+      "todowrite": "ask",
+      "webfetch": "ask",
+      "websearch": "ask"
+    },
+    "plugin": [
+      "string"
+    ],
+    "provider": {
+      "<key>": {
+        "api": "string",
+        "blacklist": [
+          "string"
+        ],
+        "env": [
+          "string"
+        ],
+        "id": "string",
+        "models": {
+          "<key>": {
+            "id": "string",
+            "attachment": false,
+            "cost": {
+              "input": 0.0,
+              "output": 0.0,
+              "cache_read": 0.0,
+              "cache_write": 0.0,
+              "context_over_200k": {
+                "input": 0.0,
+                "output": 0.0,
+                "cache_read": 0.0,
+                "cache_write": 0.0
+              }
+            },
+            "experimental": false,
+            "family": "string",
+            "headers": {
+              "<key>": "string"
+            },
+            "interleaved": true,
+            "limit": {
+              "context": 0.0,
+              "output": 0.0,
+              "input": 0.0
+            },
+            "modalities": {
+              "input": [
+                "text"
+              ],
+              "output": [
+                "text"
+              ]
+            },
+            "name": "string",
+            "options": {},
+            "provider": {
+              "api": "string",
+              "npm": "string"
+            },
+            "reasoning": false,
+            "release_date": "string",
+            "status": "alpha",
+            "temperature": false,
+            "tool_call": false,
+            "variants": {
+              "<key>": {
+                "disabled": false
+              }
+            }
+          }
+        },
+        "name": "string",
+        "npm": "string",
+        "options": {
+          "apiKey": "string",
+          "baseURL": "string",
+          "chunkTimeout": 0,
+          "enterpriseUrl": "string",
+          "headerTimeout": 0,
+          "setCacheKey": false,
+          "timeout": 0
+        },
+        "whitelist": [
+          "string"
+        ]
+      }
+    },
+    "reference": {
+      "<key>": {
+        "repository": "string",
+        "branch": "string"
+      }
+    },
+    "server": {
+      "cors": [
+        "string"
+      ],
+      "hostname": "string",
+      "mdns": false,
+      "mdnsDomain": "string",
+      "port": 0
+    },
+    "share": "manual",
+    "shell": "string",
+    "skills": {
+      "paths": [
+        "string"
+      ],
+      "urls": [
+        "string"
+      ]
+    },
+    "small_model": "string",
+    "snapshot": false,
+    "subagent_depth": 0,
+    "tool_output": {
+      "max_bytes": 0,
+      "max_lines": 0
+    },
+    "tools": {
+      "<key>": false
+    },
+    "username": "string",
+    "watcher": {
+      "ignore": [
+        "string"
+      ]
+    }
+  },
+  "GlobalHealthResponse": {
+    "healthy": true,
+    "version": "string"
+  },
+  "GlobalEventResponse": {
+    "directory": "string",
+    "payload": {
+      "id": "string",
+      "properties": {
+        "id": "string"
+      },
+      "type": "plugin.added"
+    },
+    "project": "string",
+    "workspace": "string"
+  },
+  "GlobalDisposeResponse": false,
+  "GlobalUpgradeSuccess": {
+    "success": true,
+    "version": "string"
+  },
+  "GlobalUpgradeFailure": {
+    "success": false,
+    "error": "string"
+  },
+  "ToolListResponse": [
+    {
+      "id": "string",
+      "description": "string",
+      "parameters": {
+        "<key>": {}
+      }
+    }
+  ],
+  "ToolIDsResponse": [
+    "string"
+  ],
+  "WorktreeListResponse": [
+    "string"
+  ],
+  "Worktree": {
+    "name": "string",
+    "directory": "string",
+    "branch": "string"
+  },
+  "WorktreeRemoveResponse": false,
+  "WorktreeResetResponse": false,
+  "ExperimentalCapabilitiesResponse": {
+    "backgroundSubagents": false
+  },
+  "ConsoleState": {
+    "consoleManagedProviders": [
+      "string"
+    ],
+    "switchableOrgCount": 0,
+    "activeOrgName": "string"
+  },
+  "ExperimentalConsoleListOrgsResponse": {
+    "orgs": [
+      {
+        "accountID": "string",
+        "accountEmail": "string",
+        "accountUrl": "string",
+        "orgID": "string",
+        "orgName": "string",
+        "active": false
+      }
+    ]
+  },
+  "ExperimentalConsoleSwitchOrgResponse": false,
+  "ExperimentalSessionListResponse": [
+    {
+      "id": "string",
+      "slug": "string",
+      "projectID": "string",
+      "directory": "string",
+      "title": "string",
+      "version": "string",
+      "time": {
+        "created": 0.0,
+        "updated": 0.0,
+        "compacting": 0.0,
+        "archived": 0.0
+      },
+      "project": {
+        "id": "string",
+        "worktree": "string",
+        "name": "string"
+      },
+      "workspaceID": "string",
+      "path": "string",
+      "parentID": "string",
+      "summary": {
+        "additions": 0.0,
+        "deletions": 0.0,
+        "files": 0.0,
+        "diffs": [
+          {
+            "additions": 0.0,
+            "deletions": 0.0,
+            "file": "string",
+            "patch": "string",
+            "status": "added"
+          }
+        ]
+      },
+      "cost": 0.0,
+      "tokens": {
+        "cache": {
+          "read": 0.0,
+          "write": 0.0
+        },
+        "input": 0.0,
+        "output": 0.0,
+        "reasoning": 0.0
+      },
+      "share": {
+        "url": "string"
+      },
+      "agent": "string",
+      "model": {
+        "id": "string",
+        "providerID": "string",
+        "variant": "string"
+      },
+      "metadata": {},
+      "permission": [
+        {
+          "action": "allow",
+          "pattern": "string",
+          "permission": "string"
+        }
+      ],
+      "revert": {
+        "messageID": "string",
+        "partID": "string",
+        "snapshot": "string",
+        "diff": "string"
+      }
+    }
+  ],
+  "ExperimentalSessionBackgroundResponse": false,
+  "ExperimentalResourceListResponse": {
+    "<key>": {
+      "name": "string",
+      "uri": "string",
+      "client": "string",
+      "description": "string",
+      "mimeType": "string"
+    }
+  },
+  "ExperimentalProjectCopyGenerateNameResponse": {
+    "name": "string"
+  },
+  "ExperimentalWorkspaceListResponse": [
+    {
+      "id": "string",
+      "type": "string",
+      "name": "string",
+      "projectID": "string",
+      "timeUsed": 0.0,
+      "branch": "string",
+      "directory": "string",
+      "extra": {}
+    }
+  ],
+  "ExperimentalWorkspaceCreateResponse": {
+    "id": "string",
+    "type": "string",
+    "name": "string",
+    "projectID": "string",
+    "timeUsed": 0.0,
+    "branch": "string",
+    "directory": "string",
+    "extra": {}
+  },
+  "ExperimentalWorkspaceStatusResponse": [
+    {
+      "workspaceID": "string",
+      "status": "connected"
+    }
+  ],
+  "ExperimentalWorkspaceRemoveResponse": {
+    "id": "string",
+    "type": "string",
+    "name": "string",
+    "projectID": "string",
+    "timeUsed": 0.0,
+    "branch": "string",
+    "directory": "string",
+    "extra": {}
+  },
+  "ExperimentalWorkspaceAdapterListResponse": [
+    {
+      "type": "string",
+      "name": "string",
+      "description": "string"
+    }
+  ],
+  "V2SessionActiveResponse": {
+    "data": {
+      "<key>": {}
+    }
+  },
+  "V2SessionContextResponse": {
+    "data": [
+      {}
+    ]
+  },
+  "V2SessionCreateResponse": {
+    "data": {}
+  },
+  "V2SessionEventsResponse": {
+    "id": "string",
+    "event": "string",
+    "data": "string"
+  },
+  "V2SessionGetResponse": {
+    "data": {}
+  },
+  "V2SessionHistoryResponse": {
+    "data": [
+      {}
+    ],
+    "hasMore": false
+  },
+  "V2SessionListResponse": {
+    "data": [
+      {}
+    ],
+    "cursor": {
+      "next": "string",
+      "previous": "string"
+    }
+  },
+  "V2SessionMessageResponse": {
+    "data": {}
+  },
+  "V2SessionMessagesResponse": {
+    "data": [
+      {}
+    ],
+    "cursor": {
+      "next": "string",
+      "previous": "string"
+    }
+  },
+  "V2SessionPermissionCreateResponse": {
+    "data": {}
+  },
+  "V2SessionPermissionGetResponse": {
+    "data": {}
+  },
+  "V2SessionPermissionListResponse": {
+    "data": [
+      {}
+    ]
+  },
+  "V2SessionPromptResponse": {
+    "data": {}
+  },
+  "V2SessionQuestionListResponse": {
+    "data": [
+      {}
+    ]
+  },
+  "V2SessionRevertStageResponse": {
+    "data": {}
+  },
+  "V2IntegrationAttemptStatusResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": {}
+  },
+  "V2IntegrationConnectOauthResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": {}
+  },
+  "V2IntegrationGetResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": {}
+  },
+  "V2IntegrationListResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": [
+      {}
+    ]
+  },
+  "V2PtyConnectTokenResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": {}
+  },
+  "V2PtyCreateResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": {}
+  },
+  "V2PtyGetResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": {}
+  },
+  "V2PtyListResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": [
+      {}
+    ]
+  },
+  "V2PtyUpdateResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": {}
+  },
+  "V2PermissionRequestListResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": [
+      {}
+    ]
+  },
+  "V2PermissionSavedListResponse": {
+    "data": [
+      {}
+    ]
+  },
+  "V2FsFindResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": [
+      {}
+    ]
+  },
+  "V2FsListResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": [
+      {}
+    ]
+  },
+  "V2QuestionRequestListResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": [
+      {}
+    ]
+  },
+  "V2ProviderGetResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": {}
+  },
+  "V2ProviderListResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": [
+      {}
+    ]
+  },
+  "V2HealthGetResponse": {
+    "healthy": false
+  },
+  "V2LocationGetResponse": {
+    "directory": "string",
+    "workspaceID": "string",
+    "project": {}
+  },
+  "V2AgentListResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": [
+      {}
+    ]
+  },
+  "V2ModelListResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": [
+      {}
+    ]
+  },
+  "V2CommandListResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": [
+      {}
+    ]
+  },
+  "V2SkillListResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": [
+      {}
+    ]
+  },
+  "V2EventSubscribeResponse": {
+    "type": "string"
+  },
+  "V2ReferenceListResponse": {
+    "location": {
+      "directory": "string",
+      "project": {
+        "id": "string",
+        "directory": "string"
+      },
+      "workspaceID": "string"
+    },
+    "data": [
+      {}
+    ]
+  },
+  "V2ProjectCopyCreateResponse": {
+    "directory": "string"
+  }
 }
